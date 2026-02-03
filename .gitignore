@@ -1,0 +1,9 @@
+# dependencies
+node_modules/
+
+# environment files (ANY folder)
+.env
+**/.env
+
+# uploads (if you add later)
+uploads/
